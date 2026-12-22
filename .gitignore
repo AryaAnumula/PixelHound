@@ -1,0 +1,34 @@
+# generated artifacts
+out/*
+!out/.gitkeep
+eval/corpus/*
+!eval/corpus/.gitkeep
+eval/results/*.local.json
+
+# python
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.venv/
+venv/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+
+# editors / os
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# local notes that should never be published
+notes.local.md
+*.local
+
+# generated fixture corpus
+tests/fixtures/generated/
+build/
+.coverage
+htmlcov/
